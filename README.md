@@ -1,5 +1,7 @@
 # 🍔 Crave Metrics – Fast Food & Beverage Analytics Dashboard
 
+![Crave Metrics Dashboard](CraveMetrics%20-%20DB.png)
+
 ## 📌 Project Overview
 
 Crave Metrics is an interactive Power BI dashboard designed to analyze fast-food and beverage sales data. It provides insights into revenue performance, customer ordering patterns, product categories, and branch performance.
